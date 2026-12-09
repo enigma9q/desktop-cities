@@ -1,0 +1,111 @@
+{
+  "version": 1,
+  "themes": [
+    {
+      "id": "builders",
+      "adaptive": false,
+      "name": "Little Builders",
+      "desc": "Five pixel-art buildings take shape while little builders work around your desktop.",
+      "page": "packs/builders/builders.html",
+      "status": "ready",
+      "product": "free",
+      "thumb": "url(packs/builders/thumbnail.svg) center / cover no-repeat, linear-gradient(180deg, #93c8df 0 54%, #8caf77 54% 72%, #719b60 72% 82%, #80a955 82%)",
+      "thumbSource": "custom",
+      "groups": []
+    },
+    {
+      "adaptive": false,
+      "id": "medieval",
+      "name": "Medieval City",
+      "page": "packs/medieval/medieval.html",
+      "status": "ready",
+      "groups": [],
+      "desc": "Timber cottages, stone towers and guildhalls in a medieval town.",
+      "product": "free",
+      "thumb": "url(packs/medieval/thumbnail.svg) center / cover no-repeat",
+      "thumbSource": "custom"
+    },
+    {
+      "id": "1990s",
+      "thumb": "url(packs/1990s/thumbnail.svg) center / cover no-repeat",
+      "name": "1990s",
+      "status": "ready",
+      "desc": "One worker, an electronics repair shop and a video rental store.",
+      "adaptive": false,
+      "thumbSource": "custom",
+      "product": "free",
+      "groups": [],
+      "page": "packs/1990s/1990s.html"
+    },
+    {
+      "desc": "Blue-gray city towers, lit windows, and moving construction cranes.",
+      "product": "free",
+      "page": "packs/skyline/skyline.html",
+      "adaptive": false,
+      "name": "Slate Skyline",
+      "groups": [],
+      "id": "skyline",
+      "thumb": "url(packs/skyline/thumbnail.svg) center / cover no-repeat",
+      "status": "ready",
+      "thumbSource": "custom"
+    },
+    {
+      "name": "Slate Skyline v2",
+      "page": "packs/skyline_v2/skyline.html",
+      "id": "skyline_v2",
+      "product": "free",
+      "status": "ready",
+      "thumb": "url(packs/skyline_v2/thumbnail.svg) center / cover no-repeat",
+      "adaptive": false,
+      "groups": []
+    },
+    {
+      "id": "green_island",
+      "name": "Green Island",
+      "page": "packs/green_island/green_island.html",
+      "status": "ready",
+      "product": "free",
+      "adaptive": false,
+      "groups": [],
+      "desc": "A coastal island with forests, villages and a lighthouse.",
+      "thumb": "url(packs/green_island/thumbnail.png) center / cover no-repeat",
+      "thumbSource": "custom"
+    },
+    {
+      "id": "highway",
+      "name": "Highway",
+      "page": "packs/highway/highway.html",
+      "status": "ready",
+      "product": "free",
+      "adaptive": false,
+      "groups": [],
+      "desc": "Busy highway traffic, aircraft and miniature window-top bridges.",
+      "thumb": "url(packs/highway/thumbnail.png) center / cover no-repeat",
+      "thumbSource": "custom"
+    },
+    {
+      "id": "barn",
+      "name": "Barn",
+      "page": "packs/barn/barn.html",
+      "status": "ready",
+      "product": "free",
+      "adaptive": false,
+      "groups": [],
+      "desc": "A warm barn interior with chickens nesting on your windows.",
+      "thumb": "url(packs/barn/thumbnail.png) center / cover no-repeat",
+      "thumbSource": "custom"
+    },
+    {
+      "id": "night_city",
+      "name": "Night City",
+      "page": "packs/night_city/night_city.html",
+      "status": "ready",
+      "product": "free",
+      "adaptive": false,
+      "groups": [],
+      "desc": "An amber-lit skyline, cranes and a quiet waterfront under midnight skies.",
+      "thumb": "url(packs/night_city/thumbnail.png) center / cover no-repeat",
+      "thumbSource": "custom"
+    }
+  ]
+}
